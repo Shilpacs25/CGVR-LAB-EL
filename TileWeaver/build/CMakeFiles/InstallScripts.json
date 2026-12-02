@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Projects/cgvrel/TileWeaver/TileWeaver/build/cmake_install.cmake",
+		"D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/cmake_install.cmake",
+		"D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/cmake_install.cmake",
+		"D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-build/cmake_install.cmake",
+		"D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-build/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

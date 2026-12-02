@@ -1,0 +1,272 @@
+[
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -O3 -DNDEBUG -o CMakeFiles\\glad.dir\\third_party\\glad\\src\\glad.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\third_party\\glad\\src\\glad.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/src/glad.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/glad.dir/third_party/glad/src/glad.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\imgui.dir\\_deps\\imgui-src\\imgui.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/imgui.dir/_deps/imgui-src/imgui.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\imgui.dir\\_deps\\imgui-src\\imgui_demo.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui_demo.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui_demo.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/imgui.dir/_deps/imgui-src/imgui_demo.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\imgui.dir\\_deps\\imgui-src\\imgui_draw.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui_draw.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui_draw.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/imgui.dir/_deps/imgui-src/imgui_draw.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\imgui.dir\\_deps\\imgui-src\\imgui_tables.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui_tables.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui_tables.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/imgui.dir/_deps/imgui-src/imgui_tables.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\imgui.dir\\_deps\\imgui-src\\imgui_widgets.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui_widgets.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui_widgets.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/imgui.dir/_deps/imgui-src/imgui_widgets.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\imgui.dir\\_deps\\imgui-src\\backends\\imgui_impl_glfw.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends\\imgui_impl_glfw.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends/imgui_impl_glfw.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/imgui.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\imgui.dir\\_deps\\imgui-src\\backends\\imgui_impl_opengl3.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends\\imgui_impl_opengl3.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends/imgui_impl_opengl3.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/imgui.dir/_deps/imgui-src/backends/imgui_impl_opengl3.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\main.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\main.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/main.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\utils\\Logger.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\utils\\Logger.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/utils/Logger.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/utils/Logger.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\graphics\\Window.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\graphics\\Window.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/graphics/Window.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/graphics/Window.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\graphics\\Shader.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\graphics\\Shader.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/graphics/Shader.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/graphics/Shader.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\graphics\\Camera.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\graphics\\Camera.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/graphics/Camera.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/graphics/Camera.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\graphics\\Mesh.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\graphics\\Mesh.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/graphics/Mesh.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/graphics/Mesh.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\graphics\\GeometryGenerator.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\graphics\\GeometryGenerator.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/graphics/GeometryGenerator.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/graphics/GeometryGenerator.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\rendering\\RenderObject.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\rendering\\RenderObject.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/rendering/RenderObject.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/rendering/RenderObject.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\rendering\\SceneRenderer.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\rendering\\SceneRenderer.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/rendering/SceneRenderer.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/rendering/SceneRenderer.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\ui\\UIManager.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\ui\\UIManager.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/ui/UIManager.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/ui/UIManager.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaver.dir\\src\\tiling\\TileManager.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\tiling\\TileManager.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/tiling/TileManager.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaver.dir/src/tiling/TileManager.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaverTests.dir\\tests\\test_sanity.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\tests\\test_sanity.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/tests/test_sanity.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaverTests.dir/tests/test_sanity.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaverTests.dir\\src\\utils\\Logger.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\utils\\Logger.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/utils/Logger.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaverTests.dir/src/utils/Logger.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaverTests.dir\\src\\graphics\\Camera.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\graphics\\Camera.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/graphics/Camera.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaverTests.dir/src/graphics/Camera.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/third_party/glad/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -O3 -DNDEBUG -std=c++17 -o CMakeFiles\\TileWeaverTests.dir\\src\\rendering\\RenderObject.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\src\\rendering\\RenderObject.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/src/rendering/RenderObject.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/CMakeFiles/TileWeaverTests.dir/src/rendering/RenderObject.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\context.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\context.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/context.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/context.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\init.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\init.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/init.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/init.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\input.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\input.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/input.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/input.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\monitor.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\monitor.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/monitor.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/monitor.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\platform.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\platform.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/platform.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\vulkan.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\vulkan.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/vulkan.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\window.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\window.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/window.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\egl_context.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\egl_context.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/egl_context.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\osmesa_context.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\osmesa_context.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/osmesa_context.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_init.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\null_init.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/null_init.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_monitor.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\null_monitor.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/null_monitor.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_window.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\null_window.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/null_window.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_joystick.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\null_joystick.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/null_joystick.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_module.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_module.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_module.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_module.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_time.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_time.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_time.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_time.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_thread.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_thread.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_thread.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_thread.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_init.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_init.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_init.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_init.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_joystick.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_joystick.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_joystick.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_joystick.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_monitor.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_monitor.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_monitor.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_monitor.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_window.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_window.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_window.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_window.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\gcc.exe -DUNICODE -DWINVER=0x0501 -D_GLFW_WIN32 -D_UNICODE -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/include -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src -O3 -DNDEBUG -std=c99 -Wall -o _deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\wgl_context.c.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\wgl_context.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/wgl_context.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-build/src/CMakeFiles/glfw.dir/wgl_context.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build",
+  "command": "C:\\Users\\shilp\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -ID:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src -O3 -DNDEBUG -std=c++17 -o _deps\\glm-build\\glm\\CMakeFiles\\glm.dir\\detail\\glm.cpp.obj -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src\\glm\\detail\\glm.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src/glm/detail/glm.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-build/glm/CMakeFiles/glm.dir/detail/glm.cpp.obj"
+}
+]
