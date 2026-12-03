@@ -36,9 +36,12 @@ uniform float uRimPower;    // Rim exponent
 uniform vec3 uFogColor;      // Fog tint
 uniform float uFogDensity;   // Exponential fog density
 
-// NEW uniforms for demo modes
+// NEW uniforms for demo modes & scene elements
 uniform int uRenderMode;            // 0 = Lit, 1 = Heatmap, 2 = Lit + Wireframe
 uniform float uTileResolutionLevel; // 0.0 (low) … 1.0 (high)
+uniform bool uIsSky;
+uniform bool uIsWater;
+uniform bool uWireframePass;
 
 void main()
 {
@@ -60,6 +63,14 @@ void main()
     } else {
         // Normal lit surface – optionally multiplied by vertex colour
         baseColor = uUseVertexColor ? (VertexColor * uObjectColor) : uObjectColor;
+    }
+
+    // -----------------------------------------------------------------
+    // Sky dome fast path (unlit gradient, no fog)
+    // -----------------------------------------------------------------
+    if (uIsSky) {
+        FragColor = vec4(baseColor, 1.0);
+        return;
     }
 
     // -----------------------------------------------------------------
@@ -89,25 +100,21 @@ void main()
     vec3 result = ambient + diffuse + specular + rimLight;
 
     // -----------------------------------------------------------------
-    // Wireframe overlay (mode 2) – dark edges using screen‑space derivatives
+    // Wireframe overlay pass (mode 2)
     // -----------------------------------------------------------------
-    if (uRenderMode == 2) {
-        // Derivative of texture coordinates gives an indication of triangle size
-        float edge = fwidth(TexCoords.x) + fwidth(TexCoords.y);
-        // Turn derivative into a sharp line (0 = interior, 1 = edge)
-        float wire = smoothstep(0.0, 0.02, edge);
-        // Darken edges (mix with black)
-        result = mix(result, vec3(0.0), wire);
+    if (uWireframePass) {
+        FragColor = vec4(0.05, 0.05, 0.08, 1.0);
+        return;
     }
 
     // -----------------------------------------------------------------
-    // Exponential fog blending (applies to all modes)
+    // Exponential fog blending (applies to all modes except sky)
     // -----------------------------------------------------------------
-    float distance = length(FragPos - uViewPos);
-    float fogFactor = 1.0 - exp(-uFogDensity * distance);
+    float dist = length(FragPos - uViewPos);
+    float fogFactor = 1.0 - exp(-uFogDensity * dist);
     fogFactor = clamp(fogFactor, 0.0, 1.0);
     result = mix(result, uFogColor, fogFactor);
 
-    FragColor = vec4(result, 1.0);
+    FragColor = vec4(result, uIsWater ? 0.88 : 1.0);
 }
 

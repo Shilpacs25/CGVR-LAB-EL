@@ -1,0 +1,20 @@
+Start testing: Dec 03 11:34 India Standard Time
+----------------------------------------------------------
+1/1 Testing: SanityCheck
+1/1 Test: SanityCheck
+Command: "D:/Projects/cgvrel/TileWeaver/build_msvc/bin/TileWeaverTests.exe"
+Directory: D:/Projects/cgvrel/TileWeaver/build_msvc
+"SanityCheck" start time: Dec 03 11:34 India Standard Time
+Output:
+----------------------------------------------------------
+[TileWeaver Tests] Running Sanity and Environment Verification...
+[TileWeaver Tests] All sanity, tiling, TCS, and quality metric checks passed!
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"SanityCheck" end time: Dec 03 11:34 India Standard Time
+"SanityCheck" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 03 11:34 India Standard Time

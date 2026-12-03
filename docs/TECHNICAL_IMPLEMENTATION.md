@@ -109,20 +109,28 @@ $$I_{total} = I_{ambient} + I_{diffuse} + I_{specular}$$
 ### Concept
 To assign rendering quality adaptively, the system must evaluate how computationally intensive each tile's visible contents are. 
 
-### Geometric Feature Extraction
-Each tile's complexity score $S \in [0.0, 1.0]$ is computed by evaluating regional geometric density:
-1. **Triangle Count ($T$):** The number of primitives projecting inside the tile bounds.
-2. **Vertex Density ($V$):** The concentration of transformed vertices in screen space.
-3. **Depth Variation ($\Delta Z$):** High depth gradients indicate complex silhouette edges or overlapping geometries.
+### Geometric Feature Extraction & Screen-Space Projection
+Each tile's complexity score $S \in [0.0, 1.0]$ is computed in `TileManager::updateComplexityAndQuality()` by projecting each non-sky `RenderObject`'s 8 local AABB corners into clip space via $MVP = P \cdot V \cdot M$:
+1. **Frustum Culling:** Objects with all 8 corners behind the near plane ($w \le 0.001$) or outside a single frustum plane are skipped.
+2. **Screen-Space Overlap:** Clamped NDC coordinates are mapped to $[0, 1]^2$, and the overlap fraction between the object's screen-space AABB and each tile's normalized bounds is computed.
+3. **Weighted Accumulation & Normalization:** Each overlapping tile accumulates $\text{triangles} \times \text{weight} \times \text{overlapFraction}$ (with `Terrain`/`Water` weighted at $0.15$ and `Fountain` at $1.50$), then normalized by $\max_i(\text{raw}_i)$ into $[0.0, 1.0]$ and stored in `Tile::estimatedComplexity`.
 
-### Mathematical Formulation
-$$S_{raw} = w_t \cdot \frac{T}{T_{max}} + w_v \cdot \frac{V}{V_{max}} + w_z \cdot \Delta Z$$
-where weights satisfy $w_t + w_v + w_z = 1.0$. The final score is clamped:
-$$S = \min(\max(S_{raw}, 0.0), 1.0)$$
+### Temporal Complexity Smoothing (TCS)
+To prevent quality flickering when complexity fluctuates around classification thresholds ($0.33$ and $0.66$), TileWeaver applies an Exponential Moving Average (EMA):
+$$\text{smoothed}[i] = \alpha \cdot \text{current}[i] + (1 - \alpha) \cdot \text{previous}[i]$$
+Camera movement is detected by comparing the current and previous $4 \times 4$ view matrices ($\max |\Delta V_{rc}| > 10^{-4}$):
+- **Camera Moving:** $\alpha = \text{ALPHA\_FAST} = 0.60$ (rapid adaptation to new viewpoints).
+- **Scene Stable:** $\alpha = \text{ALPHA\_SLOW} = 0.15$ (strong hysteresis against minor oscillations).
+
+### Tile Crop Projection Matrix
+For tile $i$ with normalized bounds $[u_0, u_1] \times [v_0, v_1]$, the NDC sub-rectangle is $[2u_0 - 1, 2u_1 - 1] \times [2v_0 - 1, 2v_1 - 1]$. `SceneRenderer::computeTileCropMatrix()` constructs:
+$$C = \begin{bmatrix} \frac{2}{w} & 0 & 0 & -\frac{\text{ndcRight} + \text{ndcLeft}}{w} \\ 0 & \frac{2}{h} & 0 & -\frac{\text{ndcTop} + \text{ndcBottom}}{h} \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix}, \quad P_{\text{tile}} = C \cdot P_{\text{full}}$$
+where $w = \text{ndcRight} - \text{ndcLeft}$ and $h = \text{ndcTop} - \text{ndcBottom}$. This preserves exact perspective and depth values across tile boundaries.
 
 ### Source Data Structures
-- `src/tiling/Tile.hpp`: `ComplexityClass` (`Low = 0`, `Medium = 1`, `High = 2`), `Tile::estimatedComplexity`.
-- `src/analysis/QualityMetrics.hpp`: `QualityMetrics` struct.
+- `src/tiling/Tile.hpp`: `TileQuality`, `Tile::estimatedComplexity`, `Tile::smoothedComplexity`, `Tile::resolutionScale`, `Tile::qualityTransitions`.
+- `src/tiling/TileManager.cpp`: `TileManager::updateComplexityAndQuality()`, `TileManager::classifyComplexity()`, `TileManager::applyEMA()`.
+- `src/rendering/SceneRenderer.cpp`: `SceneRenderer::computeTileCropMatrix()`, `SceneRenderer::ensureTileRenderTargets()`.
 
 ---
 

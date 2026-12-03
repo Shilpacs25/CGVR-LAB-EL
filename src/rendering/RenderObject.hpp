@@ -56,6 +56,8 @@ struct RenderObject {
     bool useVertexColor{false};
     bool autoRotate{false};
     float rotationSpeed{30.0f};
+    bool isSky{false};
+    bool isWater{false};
 
     glm::mat4 getModelMatrix() const;
 };

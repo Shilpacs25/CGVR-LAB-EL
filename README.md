@@ -72,6 +72,7 @@ TileWeaver/
 | **W / S** | Move Forward / Backward | Translates camera along local $\vec{F}$ (Front) vector. |
 | **A / D** | Strafe Left / Right | Translates camera along local $\vec{R}$ (Right) vector. |
 | **E / Q** | Elevate Up / Down | Translates camera along world $\vec{U}$ (Up) vector. |
+| **F** | Toggle Foveal Priority Mode | Prioritizes center tile (High) and neighbors (at least Medium), respecting global cap. |
 | **Mouse Scroll Wheel** | Zoom (Field of View) | Adjusts vertical FOV ($10.0^\circ$ to $90.0^\circ$); respects ImGui capture. |
 
 ---
@@ -105,22 +106,22 @@ For complete troubleshooting (missing DLLs, driver compatibility, sandbox restri
 
 ## 💡 Key Architectural Features
 
-1. **Procedural Multi-Complexity Scene Testbed:**
-   - Ground plane ($36 \times 36$ units, 24 subdivisions).
-   - 4 complexity tiers of parametric spheres: Low-Poly (160 tris), Mid-Poly (864 tris), High-Poly (3,456 tris), Ultra-Poly (10,240 tris).
-   - Multiple cubes arranged at varying depths and heights.
-2. **Dynamic Blinn-Phong Illumination:**
-   - Real-time orbiting light source with adjustable orbital speed.
-   - Dynamic ambient, diffuse, specular, and shininess uniforms.
-   - Exact normal matrix transformation: $N = (M_{3\times3})^{-T}$.
-3. **Exact Viewport Tiling:**
-   - Subdivides viewports into $M \times N$ tiles (default $4 \times 4$).
-   - Exact integer remainder distribution guarantees zero pixel gaps on non-divisible resolutions.
-4. **Interactive ImGui Diagnostic Telemetry:**
-   - Real-time framerate and frame time monitoring.
-   - GPU hardware driver introspection (`glGetString(GL_RENDERER)`).
-   - Live scene graph inspection displaying triangle counts per object.
-   - Dynamic camera and lighting adjustment sliders.
+1. **Procedural Lakeside Village Scene:**
+   - Sky dome gradient and 6 distant cloud puffs (Very Low complexity).
+   - Terrain with meadow, sandy shore, lake basin, distant hills with exponential atmospheric fog, and an animated lake surface (Low complexity).
+   - 4 village houses with roofs, chimneys, and doors, plus cobblestone pathway and wooden fences (Medium complexity).
+   - Dense forest of 68 procedurally generated pine trees with rocks and bushes (High complexity).
+   - Central stone fountain with ornate torus rims, pedestal, spire, and water jets (Ultra-High complexity).
+2. **Per-Tile Complexity Scoring & Temporal Complexity Smoothing (TCS):**
+   - Projects visible object AABBs into screen space to accumulate per-tile triangle density normalized to $[0, 1]$.
+   - Applies Exponential Moving Average (EMA): $\text{smoothed}[i] = \alpha \cdot \text{current}[i] + (1 - \alpha) \cdot \text{previous}[i]$ with $\alpha_{\text{slow}} = 0.15$ when stable and $\alpha_{\text{fast}} = 0.60$ when camera movement is detected.
+   - Classifies tiles into Low ($< 0.33 \to 0.50\times$), Medium ($0.33\text{--}0.66 \to 0.75\times$), and High ($\ge 0.66 \to 1.00\times$).
+3. **Adaptive Multi-Resolution FBO Rendering & Compositing:**
+   - Renders each tile into its own scaled FBO (`colorTex` + `depthRbo`) using a mathematically exact crop projection matrix $P_{\text{tile}} = C \cdot P_{\text{full}}$, then composites all tiles onto the default framebuffer with zero seams.
+4. **Genuine Performance & Quality Telemetry:**
+   - Double-buffered `GL_TIME_ELAPSED` GPU timer, `std::chrono::steady_clock` CPU timer, real-time pixel reduction percentage, and on-demand Uniform High vs. Adaptive PSNR (dB) and SSIM evaluation (`src/analysis/QualityMetrics.cpp`).
+5. **Foveal Priority Mode (`F` key) & Interactive ImGui Dashboard:**
+   - Live controls for Adaptive Rendering, Render Mode (Lit / Complexity Heatmap / Lit + Wireframe), Lighting, TCS, Foveal Mode, Grid Dimensions, Tile Overlay, and per-tile TCS telemetry table.
 
 ---
 

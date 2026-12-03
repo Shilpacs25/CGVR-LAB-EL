@@ -1,6 +1,7 @@
 #pragma once
 
 #include <glm/glm.hpp>
+#include "analysis/QualityMetrics.hpp"
 
 struct GLFWwindow;
 
@@ -19,22 +20,26 @@ namespace UI {
 struct UIData {
   float clearColor[4]{0.10f, 0.12f, 0.16f, 1.0f};
   bool showDemoWindow{false};
-  bool showTileOverlay{true};
-  bool showTileIds{false};
+  bool showNavigationHelp{true};
+  bool showTileOverlay{false};
+  bool showTileIds{true};
   bool showSceneGraph{true};
   float fps{0.0f};
-  float frameTimeMs{0.0f};
+  float cpuTimeMs{0.0f};
+  float gpuTimeMs{0.0f};
   int activeTileCount{0};
   int tileTriangleCount{0};
   int renderMode{0};
+  bool adaptiveEnabled{true};
+  bool tcsEnabled{true};
+  bool fovealMode{false};
+  bool lightingEnabled{true};
+  int globalQualityCap{2}; // 0=Low, 1=Medium, 2=High
   float complexityThreshold{0.5f};
-  bool fpsChanged{false};
-  bool renderModeRequested{false};
-  bool complexityThresholdRequested{false};
-  bool activeTileCountChanged{false};
-  bool tileTriangleCountChanged{false};
+  bool benchmarkRequested{false};
   int gridCols{4};
   int gridRows{4};
+  Analysis::QualityMetrics metrics{};
 };
 
 class UIManager {

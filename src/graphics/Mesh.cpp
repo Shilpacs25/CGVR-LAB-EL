@@ -1,4 +1,5 @@
 #include "graphics/Mesh.hpp"
+#include <algorithm>
 #include <utility>
 
 namespace TileWeaver {
@@ -30,7 +31,9 @@ Mesh::Mesh(Mesh&& other) noexcept
       m_vbo(other.m_vbo),
       m_ebo(other.m_ebo),
       m_vertexCount(other.m_vertexCount),
-      m_indicesCount(other.m_indicesCount) {
+      m_indicesCount(other.m_indicesCount),
+      m_boundsMin(other.m_boundsMin),
+      m_boundsMax(other.m_boundsMax) {
     other.m_vao = 0;
     other.m_vbo = 0;
     other.m_ebo = 0;
@@ -49,6 +52,8 @@ Mesh& Mesh::operator=(Mesh&& other) noexcept {
         m_ebo = other.m_ebo;
         m_vertexCount = other.m_vertexCount;
         m_indicesCount = other.m_indicesCount;
+        m_boundsMin = other.m_boundsMin;
+        m_boundsMax = other.m_boundsMax;
 
         other.m_vao = 0;
         other.m_vbo = 0;
@@ -60,6 +65,15 @@ Mesh& Mesh::operator=(Mesh&& other) noexcept {
 }
 
 void Mesh::setupMesh(const std::vector<Vertex>& vertices, const std::vector<uint32_t>& indices) {
+    if (!vertices.empty()) {
+        m_boundsMin = vertices[0].position;
+        m_boundsMax = vertices[0].position;
+        for (const auto& v : vertices) {
+            m_boundsMin = glm::min(m_boundsMin, v.position);
+            m_boundsMax = glm::max(m_boundsMax, v.position);
+        }
+    }
+
     glGenVertexArrays(1, &m_vao);
     glGenBuffers(1, &m_vbo);
     glGenBuffers(1, &m_ebo);

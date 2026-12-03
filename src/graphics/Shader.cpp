@@ -84,6 +84,7 @@ bool Shader::loadFromSource(const std::string& vertexSource, const std::string& 
     }
     m_programId = program;
     m_linked = true;
+    m_uniformCache.clear();
     return true;
 }
 
@@ -117,50 +118,60 @@ void Shader::unbind() const {
     glUseProgram(0);
 }
 
-void Shader::setMat4(const std::string& name, const glm::mat4& matrix) const {
+GLint Shader::getUniformLocation(const std::string& name) const {
+    auto it = m_uniformCache.find(name);
+    if (it != m_uniformCache.end()) {
+        return it->second;
+    }
     GLint loc = glGetUniformLocation(m_programId, name.c_str());
+    m_uniformCache.emplace(name, loc);
+    return loc;
+}
+
+void Shader::setMat4(const std::string& name, const glm::mat4& matrix) const {
+    GLint loc = getUniformLocation(name);
     if (loc >= 0) {
         glUniformMatrix4fv(loc, 1, GL_FALSE, glm::value_ptr(matrix));
     }
 }
 
 void Shader::setMat3(const std::string& name, const glm::mat3& matrix) const {
-    GLint loc = glGetUniformLocation(m_programId, name.c_str());
+    GLint loc = getUniformLocation(name);
     if (loc >= 0) {
         glUniformMatrix3fv(loc, 1, GL_FALSE, glm::value_ptr(matrix));
     }
 }
 
 void Shader::setVec4(const std::string& name, const glm::vec4& vector) const {
-    GLint loc = glGetUniformLocation(m_programId, name.c_str());
+    GLint loc = getUniformLocation(name);
     if (loc >= 0) {
         glUniform4fv(loc, 1, glm::value_ptr(vector));
     }
 }
 
 void Shader::setVec3(const std::string& name, const glm::vec3& vector) const {
-    GLint loc = glGetUniformLocation(m_programId, name.c_str());
+    GLint loc = getUniformLocation(name);
     if (loc >= 0) {
         glUniform3fv(loc, 1, glm::value_ptr(vector));
     }
 }
 
 void Shader::setFloat(const std::string& name, float value) const {
-    GLint loc = glGetUniformLocation(m_programId, name.c_str());
+    GLint loc = getUniformLocation(name);
     if (loc >= 0) {
         glUniform1f(loc, value);
     }
 }
 
 void Shader::setInt(const std::string& name, int value) const {
-    GLint loc = glGetUniformLocation(m_programId, name.c_str());
+    GLint loc = getUniformLocation(name);
     if (loc >= 0) {
         glUniform1i(loc, value);
     }
 }
 
 void Shader::setBool(const std::string& name, bool value) const {
-    GLint loc = glGetUniformLocation(m_programId, name.c_str());
+    GLint loc = getUniformLocation(name);
     if (loc >= 0) {
         glUniform1i(loc, value ? 1 : 0);
     }

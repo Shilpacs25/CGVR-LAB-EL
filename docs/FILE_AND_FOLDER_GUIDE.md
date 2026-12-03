@@ -19,25 +19,26 @@ D:/Projects/cgvrel/TileWeaver/
 │   └── phong.vert / phong.frag   # Blinn-Phong lighting shaders with normal transform
 ├── src/                          # Primary C++17 source code
 │   ├── main.cpp                  # Program entry point, event loop, frame coordination
-│   ├── analysis/                 # Image and complexity metrics data structures
-│   │   └── QualityMetrics.hpp    # Definitions for PSNR, SSIM, and quality distribution
+│   ├── analysis/                 # Image and complexity metrics
+│   │   ├── QualityMetrics.hpp    # QualityMetrics struct & PSNR/SSIM declarations
+│   │   └── QualityMetrics.cpp    # C++17 PSNR and 8x8 luminance SSIM implementation
 │   ├── graphics/                 # Low-level OpenGL & platform abstractions
 │   │   ├── Camera.hpp / .cpp     # 6-DOF FPS Camera (View & Projection matrices)
-│   │   ├── GeometryGenerator.hpp # Procedural mesh generators (Plane, Cube, Spheres)
+│   │   ├── GeometryGenerator.hpp # Procedural generators (Terrain, SkyDome, Lake, Cylinder, Cone, Torus, Cube, Sphere)
 │   │   ├── GeometryGenerator.cpp # Vertex calculation & tessellation algorithms
-│   │   ├── Mesh.hpp / .cpp       # OpenGL VAO, VBO, EBO wrapper & draw calls
+│   │   ├── Mesh.hpp / .cpp       # OpenGL VAO, VBO, EBO wrapper, AABB bounds & draw calls
 │   │   ├── Shader.hpp / .cpp     # GLSL compilation, linking, and uniform dispatch
 │   │   └── Window.hpp / .cpp     # GLFW window creation, event polling, and GLAD setup
 │   ├── rendering/                # Scene orchestration and render interfaces
 │   │   ├── Renderer.hpp          # Base abstract rendering interface
 │   │   ├── RenderObject.hpp      # Scene node structures, materials, complexity tiers
 │   │   ├── RenderObject.cpp      # Model matrix transformation calculation
-│   │   └── SceneRenderer.hpp/.cpp# Scene composition, lighting animation, object drawing
-│   ├── tiling/                   # Viewport tiling logic
+│   │   └── SceneRenderer.hpp/.cpp# Lakeside Village scene, per-tile FBO passes & compositing
+│   ├── tiling/                   # Viewport tiling, complexity & TCS logic
 │   │   ├── Tile.hpp              # Tile data structures, quality & complexity enums
-│   │   └── TileManager.hpp / .cpp# Grid coordinate partitioner & remainder distributor
+│   │   └── TileManager.hpp / .cpp# Grid partitioner, AABB complexity scoring, EMA TCS, Foveal mode
 │   ├── ui/                       # Immediate-mode user interface
-│   │   └── UIManager.hpp / .cpp  # Dear ImGui multi-tab diagnostic dashboard
+│   │   └── UIManager.hpp / .cpp  # Dear ImGui dashboard (Telemetry, Tiles & TCS, Camera, Lighting, Scene)
 │   └── utils/                    # Common diagnostic and logging utilities
 │       └── Logger.hpp / .cpp     # Thread-safe console & file logger
 ├── tests/                        # Automated unit testing suite

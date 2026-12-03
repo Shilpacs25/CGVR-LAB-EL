@@ -26,11 +26,11 @@
 > 
 > First, our **TileManager** divides the viewport into a configurable 2D grid—for instance, 4 by 4 tiles. It uses an exact integer remainder distribution algorithm to guarantee that there are zero gaps or seams, even on non-divisible screen resolutions.
 > 
-> Second, our 3D scene incorporates **multi-tier geometric complexity**. In our testbed, we procedurally generate objects ranging from simple 12-triangle cubes to ultra-dense spheres with over 10,000 triangles, arranged at varying depths.
+> Second, our 3D scene is a procedurally generated **Lakeside Village** with clearly separated spatial complexity: a gradient sky and distant clouds (Very Low), rolling hills and an animated lake (Low), four cottages with roofs, fences, and a cobblestone pathway (Medium), a dense 68-tree pine forest (High), and an ornate central stone fountain (Ultra-High).
 > 
-> Third, the engine evaluates the visual complexity in each tile. Complex regions with dense triangle counts receive high rasterization quality, while simple regions receive lower resolution scales.
+> Third, the engine projects object bounding boxes into screen space to score per-tile complexity, applies **Temporal Complexity Smoothing (TCS)** via an Exponential Moving Average ($\alpha_{\text{slow}} = 0.15$, $\alpha_{\text{fast}} = 0.60$) to prevent quality flickering, renders each tile into its own scaled FBO (`0.50x`, `0.75x`, or `1.00x`) using an exact crop projection matrix, and composites them seamlessly. It also includes an optional **Foveal Priority Mode** (`F` key) and live **PSNR/SSIM** + `GL_TIME_ELAPSED` GPU benchmarking.
 > 
-> Finally, we have an interactive **Dear ImGui dashboard** that gives real-time telemetry: live FPS, hardware vendor strings, dynamic camera controls, orbiting Blinn-Phong lighting controls, and full hierarchical inspection of scene triangle counts.
+> Finally, our interactive **Dear ImGui dashboard** displays real-time FPS, CPU and GPU frame times, pixel reduction percentage, per-tile TCS scores and quality switches, and full scene controls.
 > 
 > Everything you see is written cleanly in modern C++17 and OpenGL 3.3 Core Profile, fully adhering to modern shader-based graphics programming."
 

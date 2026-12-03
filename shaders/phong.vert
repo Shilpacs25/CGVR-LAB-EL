@@ -14,12 +14,25 @@ uniform mat4 uModel;
 uniform mat4 uView;
 uniform mat4 uProjection;
 uniform mat3 uNormalMatrix;
+uniform float uTime;
+uniform bool uIsWater;
 
 void main()
 {
     vec4 worldPos = uModel * vec4(aPos, 1.0);
+    vec3 localNormal = aNormal;
+
+    if (uIsWater) {
+        float wave1 = sin(worldPos.x * 0.8 + uTime * 2.2) * 0.04;
+        float wave2 = cos(worldPos.z * 0.9 - uTime * 1.7) * 0.035;
+        worldPos.y += wave1 + wave2;
+        float dwdx = cos(worldPos.x * 0.8 + uTime * 2.2) * 0.8 * 0.04;
+        float dwdz = -sin(worldPos.z * 0.9 - uTime * 1.7) * 0.9 * 0.035;
+        localNormal = normalize(vec3(-dwdx, 1.0, -dwdz));
+    }
+
     FragPos = worldPos.xyz;
-    Normal = normalize(uNormalMatrix * aNormal);
+    Normal = normalize(uIsWater ? localNormal : (uNormalMatrix * localNormal));
     TexCoords = aTexCoords;
     VertexColor = aColor;
 

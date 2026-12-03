@@ -1,6 +1,7 @@
 #pragma once
 
 #include <string>
+#include <unordered_map>
 #include <glad/glad.h>
 #include <glm/glm.hpp>
 
@@ -34,9 +35,11 @@ public:
 private:
     bool compileShader(GLuint shader, const std::string& source, const std::string& typeName);
     bool linkProgram(GLuint program);
+    GLint getUniformLocation(const std::string& name) const;
 
     GLuint m_programId{0};
     bool m_linked{false};
+    mutable std::unordered_map<std::string, GLint> m_uniformCache;
 };
 
 } // namespace Graphics

@@ -101,6 +101,8 @@ set(TILEWEAVER_SOURCES
     src/graphics/GeometryGenerator.cpp
     src/rendering/RenderObject.cpp
     src/rendering/SceneRenderer.cpp
+    src/tiling/TileManager.cpp
+    src/analysis/QualityMetrics.cpp
     src/ui/UIManager.cpp
 )
 
@@ -116,6 +118,7 @@ set(TILEWEAVER_HEADERS
     src/rendering/SceneRenderer.hpp
     src/ui/UIManager.hpp
     src/tiling/Tile.hpp
+    src/tiling/TileManager.hpp
     src/analysis/QualityMetrics.hpp
 )
 
@@ -176,7 +179,11 @@ add_executable(TileWeaverTests
     tests/test_sanity.cpp
     src/utils/Logger.cpp
     src/graphics/Camera.cpp
+    src/graphics/Mesh.cpp
+    src/graphics/GeometryGenerator.cpp
     src/rendering/RenderObject.cpp
+    src/tiling/TileManager.cpp
+    src/analysis/QualityMetrics.cpp
 )
 
 target_include_directories(TileWeaverTests PRIVATE

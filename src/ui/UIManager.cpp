@@ -3,6 +3,7 @@
 #include "graphics/Camera.hpp"
 #include "rendering/SceneRenderer.hpp"
 
+#include <cstdio>
 #include <imgui.h>
 #include <backends/imgui_impl_glfw.h>
 #include <backends/imgui_impl_opengl3.h>
@@ -87,9 +88,44 @@ void UIManager::render(UIData& data,
             ImGui::TextColored(ImVec4(0.4f, 1.0f, 0.4f, 1.0f), "[Right Mouse Drag] : Rotate / Look");
             ImGui::TextColored(ImVec4(0.4f, 0.8f, 1.0f, 1.0f), "[W, A, S, D]        : Fly Forward/Left/Back/Right");
             ImGui::TextColored(ImVec4(1.0f, 0.9f, 0.4f, 1.0f), "[Q, E]              : Move Down / Up");
-            ImGui::TextColored(ImVec4(1.0f, 0.5f, 0.8f, 1.0f), "[Mouse Scroll]      : Zoom (FOV)");
+            ImGui::TextColored(ImVec4(1.0f, 0.5f, 0.8f, 1.0f), "[F] Foveal Mode     | [Mouse Scroll] : Zoom (FOV)");
         }
         ImGui::End();
+    }
+
+    // Optional Viewport Tile Overlay (drawn behind UI windows)
+    if (data.showTileOverlay) {
+        ImDrawList* bg = ImGui::GetBackgroundDrawList();
+        const auto& tiles = sceneRenderer.getTileManager().getTiles();
+        const auto& cfg = sceneRenderer.getTileManager().getConfig();
+        float scaleX = (cfg.viewportWidth > 0) ? (static_cast<float>(windowWidth) / cfg.viewportWidth) : 1.0f;
+        float scaleY = (cfg.viewportHeight > 0) ? (static_cast<float>(windowHeight) / cfg.viewportHeight) : 1.0f;
+
+        for (const auto& t : tiles) {
+            float x0 = t.x * scaleX;
+            float x1 = (t.x + t.width) * scaleX;
+            // Convert OpenGL bottom-left Y to ImGui top-left Y
+            float y0 = static_cast<float>(windowHeight) - (t.y + t.height) * scaleY;
+            float y1 = static_cast<float>(windowHeight) - t.y * scaleY;
+
+            ImU32 borderCol = IM_COL32(80, 220, 120, 180);
+            const char* qLabel = "LOW (0.5x)";
+            if (t.quality == Tiling::TileQuality::Medium) {
+                borderCol = IM_COL32(255, 210, 60, 200);
+                qLabel = "MED (0.75x)";
+            } else if (t.quality >= Tiling::TileQuality::High) {
+                borderCol = IM_COL32(255, 90, 90, 210);
+                qLabel = "HIGH (1.0x)";
+            }
+            bg->AddRect(ImVec2(x0, y0), ImVec2(x1, y1), borderCol, 0.0f, 0, 1.5f);
+
+            if (data.showTileIds) {
+                char buf[64];
+                std::snprintf(buf, sizeof(buf), "T%u %s\nRaw:%.2f Sm:%.2f",
+                              t.id, qLabel, t.estimatedComplexity, t.smoothedComplexity);
+                bg->AddText(ImVec2(x0 + 6.0f, y0 + 6.0f), IM_COL32(255, 255, 255, 220), buf);
+            }
+        }
     }
 
     // Main TileWeaver Control Center & Dashboard
@@ -102,34 +138,149 @@ void UIManager::render(UIData& data,
         ImGui::Separator();
 
         if (ImGui::BeginTabBar("TileWeaverTabs")) {
-            // Tab 1: Performance & Hardware
+            // Tab 1: Performance & Adaptive Rendering Controls
             if (ImGui::BeginTabItem("Telemetry")) {
-                ImGuiIO& io = ImGui::GetIO();
-                ImGui::Text("Performance:");
-                ImGui::BulletText("Framerate: %.1f FPS", io.Framerate);
-                ImGui::BulletText("Frame Time: %.3f ms", 1000.0f / (io.Framerate > 0.0f ? io.Framerate : 1.0f));
-                ImGui::BulletText("Viewport: %d x %d px", windowWidth, windowHeight);
+                const auto& tm = sceneRenderer.getTileManager();
+                const auto& cfg = tm.getConfig();
+                auto sceneStats = sceneRenderer.getStatistics();
+
+                ImGui::Text("Performance (Real-Time):");
+                ImGui::BulletText("FPS: %.1f", data.fps);
+                ImGui::BulletText("CPU Frame Time: %.3f ms", data.cpuTimeMs);
+                ImGui::BulletText("GPU Frame Time (GL_TIME_ELAPSED): %.3f ms", data.gpuTimeMs);
+                ImGui::BulletText("Viewport: %d x %d px | Grid: %u x %u (%u tiles)",
+                                  windowWidth, windowHeight, cfg.columns, cfg.rows, tm.tileCount());
+                ImGui::BulletText("Scene Triangles: %zu", sceneStats.totalTriangles);
 
                 ImGui::Separator();
-                ImGui::Text("OpenGL Context & Hardware:");
+                ImGui::Text("Adaptive Rendering Controls:");
+                if (ImGui::Checkbox("Adaptive Multi-Resolution", &data.adaptiveEnabled)) {
+                    sceneRenderer.setAdaptiveEnabled(data.adaptiveEnabled);
+                }
+
+                const char* renderModes[] = { "Lit Surface", "Complexity Heatmap", "Lit + Wireframe" };
+                if (ImGui::Combo("Render Mode", &data.renderMode, renderModes, 3)) {
+                    sceneRenderer.setRenderMode(data.renderMode);
+                }
+
+                if (ImGui::Checkbox("Blinn-Phong Lighting", &data.lightingEnabled)) {
+                    sceneRenderer.setLightingEnabled(data.lightingEnabled);
+                }
+
+                const char* capNames[] = { "Low (0.50x)", "Medium (0.75x)", "High (1.00x)" };
+                if (ImGui::Combo("Global Quality Cap", &data.globalQualityCap, capNames, 3)) {
+                    sceneRenderer.setGlobalQualityCap(static_cast<Tiling::TileQuality>(data.globalQualityCap));
+                }
+
+                bool gridChanged = false;
+                gridChanged |= ImGui::SliderInt("Grid Columns", &data.gridCols, 2, 8);
+                gridChanged |= ImGui::SliderInt("Grid Rows", &data.gridRows, 2, 8);
+                if (gridChanged) {
+                    sceneRenderer.setGridDimensions(static_cast<uint32_t>(data.gridCols),
+                                                    static_cast<uint32_t>(data.gridRows));
+                }
+
+                ImGui::Checkbox("Show Tile Overlay", &data.showTileOverlay);
+                ImGui::SameLine();
+                ImGui::Checkbox("Show Tile Labels", &data.showTileIds);
+
+                ImGui::Separator();
+                ImGui::Text("Pixel Savings & Novelty Features:");
+                ImGui::BulletText("Mode: %s", sceneRenderer.isAdaptiveEnabled() ? "Adaptive Multi-Res" : "Uniform High-Res");
+                ImGui::BulletText("Rendered Pixels: %zu / %zu (%.2f%% saved)",
+                                  sceneRenderer.getRenderedPixels(),
+                                  sceneRenderer.getNativePixels(),
+                                  sceneRenderer.getPixelReductionPercent());
+
+                if (ImGui::Checkbox("Temporal Complexity Smoothing (TCS)", &data.tcsEnabled)) {
+                    sceneRenderer.setTCSEnabled(data.tcsEnabled);
+                }
+                ImGui::BulletText("TCS Status: %s | Camera: %s | alpha=%.2f | Transitions: %u",
+                                  sceneRenderer.isTCSEnabled() ? "ACTIVE" : "OFF",
+                                  tm.isCameraMoving() ? "Moving (Fast)" : "Stable (Slow)",
+                                  tm.getLastAlpha(),
+                                  tm.getTotalQualityTransitions());
+
+                if (ImGui::Checkbox("Foveal Priority Mode [F]", &data.fovealMode)) {
+                    sceneRenderer.setFovealMode(data.fovealMode);
+                }
+
+                ImGui::Separator();
+                if (ImGui::Button("Compare Uniform High vs Adaptive (PSNR/SSIM)")) {
+                    data.benchmarkRequested = true;
+                }
+                if (data.metrics.hasComparison) {
+                    ImGui::BulletText("PSNR: %.2f dB | SSIM: %.4f", data.metrics.psnr, data.metrics.ssim);
+                    ImGui::BulletText("Pixel Reduction: %.2f%%", data.metrics.pixelReductionPercent);
+                    ImGui::BulletText("Uniform High -> GPU: %.3f ms | CPU: %.3f ms",
+                                      data.metrics.uniformGpuTimeMs, data.metrics.uniformCpuTimeMs);
+                    ImGui::BulletText("Adaptive     -> GPU: %.3f ms | CPU: %.3f ms",
+                                      data.metrics.adaptiveGpuTimeMs, data.metrics.adaptiveCpuTimeMs);
+                } else {
+                    ImGui::TextDisabled("Click Compare to capture & measure PSNR/SSIM.");
+                }
+
+                ImGui::Separator();
                 const GLubyte* renderer = glGetString(GL_RENDERER);
-                const GLubyte* version = glGetString(GL_VERSION);
-                ImGui::BulletText("Renderer: %s", renderer ? reinterpret_cast<const char*>(renderer) : "Unknown");
-                ImGui::BulletText("OpenGL: %s", version ? reinterpret_cast<const char*>(version) : "Unknown");
-
-                ImGui::Separator();
-                ImGui::Text("Background:");
-                ImGui::ColorEdit3("Clear Color", data.clearColor);
-
-                ImGui::Separator();
-                ImGui::Text("Tile Partitioning Architecture:");
-                ImGui::TextDisabled("Future Adaptive Modules:");
-                ImGui::BulletText("Complexity Estimator: Ready");
-                ImGui::BulletText("Dynamic Quality Allocator: Ready");
-                ImGui::BulletText("Tile Compositor: Ready");
-
+                ImGui::TextDisabled("GPU: %s", renderer ? reinterpret_cast<const char*>(renderer) : "Unknown");
                 ImGui::Checkbox("Show Navigation Help", &data.showNavigationHelp);
-                ImGui::Checkbox("Show ImGui Demo Window", &data.showDemoWindow);
+                ImGui::SameLine();
+                ImGui::Checkbox("ImGui Demo", &data.showDemoWindow);
+
+                ImGui::EndTabItem();
+            }
+
+            // Tab 2: Per-Tile Complexity & TCS Telemetry
+            if (ImGui::BeginTabItem("Tiles & TCS")) {
+                const auto& tm = sceneRenderer.getTileManager();
+                const auto& tiles = tm.getTiles();
+
+                ImGui::TextColored(ImVec4(0.3f, 0.9f, 1.0f, 1.0f), "Temporal Complexity Smoothing (EMA)");
+                ImGui::TextWrapped("smoothed[i] = alpha * current[i] + (1 - alpha) * previous[i]");
+                ImGui::BulletText("ALPHA_SLOW = 0.15 (Stable) | ALPHA_FAST = 0.60 (Moving)");
+                ImGui::BulletText("Current State: %s (alpha = %.2f)",
+                                  tm.isCameraMoving() ? "Camera Moving" : "Scene Stable",
+                                  tm.getLastAlpha());
+                ImGui::BulletText("Total Quality Transitions: %u", tm.getTotalQualityTransitions());
+
+                ImGui::Separator();
+                if (ImGui::BeginTable("TileTable", 6, ImGuiTableFlags_Borders | ImGuiTableFlags_RowBg | ImGuiTableFlags_ScrollY, ImVec2(0, 320))) {
+                    ImGui::TableSetupColumn("Tile");
+                    ImGui::TableSetupColumn("Raw");
+                    ImGui::TableSetupColumn("Smoothed");
+                    ImGui::TableSetupColumn("Quality");
+                    ImGui::TableSetupColumn("Scale");
+                    ImGui::TableSetupColumn("Switches");
+                    ImGui::TableHeadersRow();
+
+                    for (const auto& t : tiles) {
+                        ImGui::TableNextRow();
+                        ImGui::TableSetColumnIndex(0);
+                        ImGui::Text("T%u (%u,%u)", t.id, t.col, t.row);
+
+                        ImGui::TableSetColumnIndex(1);
+                        ImGui::Text("%.3f", t.estimatedComplexity);
+
+                        ImGui::TableSetColumnIndex(2);
+                        ImGui::Text("%.3f", t.smoothedComplexity);
+
+                        ImGui::TableSetColumnIndex(3);
+                        if (t.quality == Tiling::TileQuality::Low) {
+                            ImGui::TextColored(ImVec4(0.4f, 1.0f, 0.5f, 1.0f), "Low");
+                        } else if (t.quality == Tiling::TileQuality::Medium) {
+                            ImGui::TextColored(ImVec4(1.0f, 0.85f, 0.3f, 1.0f), "Medium");
+                        } else {
+                            ImGui::TextColored(ImVec4(1.0f, 0.4f, 0.4f, 1.0f), "High");
+                        }
+
+                        ImGui::TableSetColumnIndex(4);
+                        ImGui::Text("%.2fx", t.resolutionScale);
+
+                        ImGui::TableSetColumnIndex(5);
+                        ImGui::Text("%u", t.qualityTransitions);
+                    }
+                    ImGui::EndTable();
+                }
 
                 ImGui::EndTabItem();
             }

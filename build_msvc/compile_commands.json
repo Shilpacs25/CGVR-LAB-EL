@@ -1,0 +1,302 @@
+[
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /FoCMakeFiles\\glad.dir\\third_party\\glad\\src\\glad.c.obj /FdCMakeFiles\\glad.dir\\glad.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\src\\glad.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/third_party/glad/src/glad.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/glad.dir/third_party/glad/src/glad.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\imgui.dir\\TileWeaver\\build\\_deps\\imgui-src\\imgui.cpp.obj /FdCMakeFiles\\imgui.dir\\imgui.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/imgui.dir/TileWeaver/build/_deps/imgui-src/imgui.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\imgui.dir\\TileWeaver\\build\\_deps\\imgui-src\\imgui_demo.cpp.obj /FdCMakeFiles\\imgui.dir\\imgui.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui_demo.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui_demo.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/imgui.dir/TileWeaver/build/_deps/imgui-src/imgui_demo.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\imgui.dir\\TileWeaver\\build\\_deps\\imgui-src\\imgui_draw.cpp.obj /FdCMakeFiles\\imgui.dir\\imgui.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui_draw.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui_draw.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/imgui.dir/TileWeaver/build/_deps/imgui-src/imgui_draw.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\imgui.dir\\TileWeaver\\build\\_deps\\imgui-src\\imgui_tables.cpp.obj /FdCMakeFiles\\imgui.dir\\imgui.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui_tables.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui_tables.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/imgui.dir/TileWeaver/build/_deps/imgui-src/imgui_tables.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\imgui.dir\\TileWeaver\\build\\_deps\\imgui-src\\imgui_widgets.cpp.obj /FdCMakeFiles\\imgui.dir\\imgui.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\imgui_widgets.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/imgui_widgets.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/imgui.dir/TileWeaver/build/_deps/imgui-src/imgui_widgets.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\imgui.dir\\TileWeaver\\build\\_deps\\imgui-src\\backends\\imgui_impl_glfw.cpp.obj /FdCMakeFiles\\imgui.dir\\imgui.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends\\imgui_impl_glfw.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends/imgui_impl_glfw.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/imgui.dir/TileWeaver/build/_deps/imgui-src/backends/imgui_impl_glfw.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\imgui.dir\\TileWeaver\\build\\_deps\\imgui-src\\backends\\imgui_impl_opengl3.cpp.obj /FdCMakeFiles\\imgui.dir\\imgui.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends\\imgui_impl_opengl3.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/imgui-src/backends/imgui_impl_opengl3.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/imgui.dir/TileWeaver/build/_deps/imgui-src/backends/imgui_impl_opengl3.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\main.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\main.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/main.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\utils\\Logger.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\utils\\Logger.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/utils/Logger.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/utils/Logger.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\graphics\\Window.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\graphics\\Window.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/graphics/Window.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/graphics/Window.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\graphics\\Shader.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\graphics\\Shader.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/graphics/Shader.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/graphics/Shader.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\graphics\\Camera.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\graphics\\Camera.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/graphics/Camera.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/graphics/Camera.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\graphics\\Mesh.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\graphics\\Mesh.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/graphics/Mesh.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/graphics/Mesh.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\graphics\\GeometryGenerator.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\graphics\\GeometryGenerator.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/graphics/GeometryGenerator.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/graphics/GeometryGenerator.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\rendering\\RenderObject.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\rendering\\RenderObject.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/rendering/RenderObject.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/rendering/RenderObject.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\rendering\\SceneRenderer.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\rendering\\SceneRenderer.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/rendering/SceneRenderer.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/rendering/SceneRenderer.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\tiling\\TileManager.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\tiling\\TileManager.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/tiling/TileManager.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/tiling/TileManager.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\analysis\\QualityMetrics.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\analysis\\QualityMetrics.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/analysis/QualityMetrics.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/analysis/QualityMetrics.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\imgui-src\\backends /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaver.dir\\src\\ui\\UIManager.cpp.obj /FdCMakeFiles\\TileWeaver.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\ui\\UIManager.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/ui/UIManager.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaver.dir/src/ui/UIManager.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaverTests.dir\\tests\\test_sanity.cpp.obj /FdCMakeFiles\\TileWeaverTests.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\tests\\test_sanity.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/tests/test_sanity.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaverTests.dir/tests/test_sanity.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaverTests.dir\\src\\utils\\Logger.cpp.obj /FdCMakeFiles\\TileWeaverTests.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\utils\\Logger.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/utils/Logger.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaverTests.dir/src/utils/Logger.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaverTests.dir\\src\\graphics\\Camera.cpp.obj /FdCMakeFiles\\TileWeaverTests.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\graphics\\Camera.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/graphics/Camera.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaverTests.dir/src/graphics/Camera.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaverTests.dir\\src\\graphics\\Mesh.cpp.obj /FdCMakeFiles\\TileWeaverTests.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\graphics\\Mesh.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/graphics/Mesh.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaverTests.dir/src/graphics/Mesh.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaverTests.dir\\src\\graphics\\GeometryGenerator.cpp.obj /FdCMakeFiles\\TileWeaverTests.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\graphics\\GeometryGenerator.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/graphics/GeometryGenerator.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaverTests.dir/src/graphics/GeometryGenerator.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaverTests.dir\\src\\rendering\\RenderObject.cpp.obj /FdCMakeFiles\\TileWeaverTests.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\rendering\\RenderObject.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/rendering/RenderObject.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaverTests.dir/src/rendering/RenderObject.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaverTests.dir\\src\\tiling\\TileManager.cpp.obj /FdCMakeFiles\\TileWeaverTests.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\tiling\\TileManager.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/tiling/TileManager.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaverTests.dir/src/tiling/TileManager.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\src -ID:\\Projects\\cgvrel\\TileWeaver\\third_party\\glad\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\TileWeaverTests.dir\\src\\analysis\\QualityMetrics.cpp.obj /FdCMakeFiles\\TileWeaverTests.dir\\ /FS -c D:\\Projects\\cgvrel\\TileWeaver\\src\\analysis\\QualityMetrics.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/src/analysis/QualityMetrics.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/CMakeFiles/TileWeaverTests.dir/src/analysis/QualityMetrics.cpp.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\context.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\context.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/context.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/context.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\init.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\init.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/init.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/init.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\input.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\input.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/input.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/input.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\monitor.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\monitor.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/monitor.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/monitor.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\platform.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\platform.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/platform.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\vulkan.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\vulkan.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/vulkan.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\window.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\window.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/window.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\egl_context.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\egl_context.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/egl_context.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\osmesa_context.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\osmesa_context.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/osmesa_context.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_init.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\null_init.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/null_init.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_monitor.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\null_monitor.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/null_monitor.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_window.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\null_window.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/null_window.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\null_joystick.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\null_joystick.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/null_joystick.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_module.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_module.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_module.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_module.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_time.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_time.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_time.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_time.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_thread.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_thread.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_thread.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_thread.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_init.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_init.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_init.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_init.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_joystick.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_joystick.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_joystick.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_joystick.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_monitor.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_monitor.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_monitor.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_monitor.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\win32_window.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\win32_window.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/win32_window.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_window.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\include -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src -ID:\\Projects\\cgvrel\\TileWeaver\\build_msvc\\_deps\\glfw-build\\src /DWIN32 /D_WINDOWS /O2 /Ob2 /DNDEBUG -MD /W3 /Fo_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\wgl_context.c.obj /Fd_deps\\glfw-build\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glfw-src\\src\\wgl_context.c",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glfw-src/src/wgl_context.c",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glfw-build/src/CMakeFiles/glfw.dir/wgl_context.c.obj"
+},
+{
+  "directory": "D:/Projects/cgvrel/TileWeaver/build_msvc",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /Za /fp:precise /Fo_deps\\glm-build\\glm\\CMakeFiles\\glm.dir\\detail\\glm.cpp.obj /Fd_deps\\glm-build\\glm\\CMakeFiles\\glm.dir\\glm.pdb /FS -c D:\\Projects\\cgvrel\\TileWeaver\\TileWeaver\\build\\_deps\\glm-src\\glm\\detail\\glm.cpp",
+  "file": "D:/Projects/cgvrel/TileWeaver/TileWeaver/build/_deps/glm-src/glm/detail/glm.cpp",
+  "output": "D:/Projects/cgvrel/TileWeaver/build_msvc/_deps/glm-build/glm/CMakeFiles/glm.dir/detail/glm.cpp.obj"
+}
+]

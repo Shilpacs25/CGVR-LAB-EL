@@ -23,12 +23,12 @@ flowchart TD
 
     subgraph LOOP ["Phase B: Per-Frame Rendering Loop (while !window.shouldClose)"]
         B1["10. Delta Time & Clock Query (glfwGetTime)"] --> B2["11. Event Polling (glfwPollEvents)"]
-        B2 --> B3["12. User Navigation & Input Handling (WASD, Q/E, Mouse Drag)"]
+        B2 --> B3["12. User Navigation & Input Handling (WASD, Q/E, F, Mouse Drag)"]
         B3 --> B4["13. Dynamic Scene Physics & Light Orbit (SceneRenderer::update)"]
-        B4 --> B5["14. Viewport Query & Framebuffer Clearance (glClear Color & Depth)"]
-        B5 --> B6["15. 3D Scene Rasterization (SceneRenderer::renderScene)"]
-        B6 --> B7["16. Dear ImGui Frame Assembly (UIManager::beginFrame & render)"]
-        B7 --> B8["17. UI Rasterization Pass (UIManager::endFrame)"]
+        B4 --> B5["14. Per-Tile AABB Complexity Scoring & TCS EMA (TileManager)"]
+        B5 --> B6["15. Adaptive Per-Tile FBO Passes + Crop Matrix (SceneRenderer)"]
+        B6 --> B7["16. Seamless Textured-Quad Compositing & GL_TIME_ELAPSED Readback"]
+        B7 --> B8["17. Dear ImGui Telemetry & Tiles/TCS Overlay (UIManager)"]
         B8 --> B9["18. Double-Buffer Swap (Window::swapBuffers)"]
     end
 

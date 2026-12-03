@@ -8,10 +8,10 @@
 
 To evaluate whether adaptive tile-based rendering achieves its architectural goals, the rendering engine must be subjected to controlled, reproducible experimental conditions:
 
-1. **Controlled Hardware State:** Tests are executed with fixed window dimensions ($1280 \times 720$ pixels) and a consistent 3D camera trajectory viewing all 10 procedural scene objects.
-2. **Warm-Up Phase (60 Frames):** The first 60 frames of execution are excluded from performance calculations. This ensures that GPU driver state allocation, shader bytecode compilation, and initial VRAM caching effects do not skew measured frame times.
-3. **Measurement Phase (300 Frames):** Timing samples are recorded across 300 steady-state frames using monotonic timers (`std::chrono::steady_clock`).
-4. **Independent Quality Evaluation:** Image quality captures are taken outside of the active measurement loop to prevent disk I/O and GPU read-back latency (`glReadPixels`) from corrupting framerate numbers. UI overlays are hidden during capture to ensure only pure 3D scene rendering is compared.
+1. **Controlled Hardware State:** Tests are executed with configurable window dimensions (default $1280 \times 720$ pixels) viewing the procedural Lakeside Village scene (sky, distant hills, animated lake, 4 cottages, cobblestone path, fences, 68-tree forest, and central stone fountain).
+2. **Real-Time Hardware Timers:** GPU render time is measured via double-buffered OpenGL timer queries (`GL_TIME_ELAPSED`), and CPU frame time is measured via `std::chrono::steady_clock`.
+3. **On-Demand Quality & Performance Comparison:** Clicking **"Compare Uniform High vs Adaptive (PSNR/SSIM)"** in the Telemetry tab renders both Uniform High-Resolution ($1.0\times$) and Adaptive Multi-Resolution frames at the exact same camera pose and frozen simulation state, reads back both color buffers via `glReadPixels`, and computes genuine PSNR (dB) and 8×8 luminance SSIM in `src/analysis/QualityMetrics.cpp` (independent of OpenCV).
+4. **No Fabricated Numbers:** Live measurements depend on the user's active GPU, resolution, and camera viewpoint and are reported directly in the ImGui Telemetry tab.
 
 ---
 
